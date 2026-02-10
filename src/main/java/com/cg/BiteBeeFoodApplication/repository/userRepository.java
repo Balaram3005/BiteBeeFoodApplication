@@ -1,0 +1,13 @@
+package com.cg.BiteBeeFoodApplication.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.cg.BiteBeeFoodApplication.entity.User;
+@Repository
+public interface userRepository extends JpaRepository<User, Integer>{
+	
+	public User findUserByUemail(String email);
+	
+	public boolean existsUserByUemail(String email);
+}
